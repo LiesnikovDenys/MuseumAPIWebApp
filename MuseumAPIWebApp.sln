@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MuseumAPIWebApp", "MuseumAPIWebApp\MuseumAPIWebApp.csproj", "{65E4AFE4-21A7-4471-A29B-C6A69B4C07A8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{65E4AFE4-21A7-4471-A29B-C6A69B4C07A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65E4AFE4-21A7-4471-A29B-C6A69B4C07A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65E4AFE4-21A7-4471-A29B-C6A69B4C07A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65E4AFE4-21A7-4471-A29B-C6A69B4C07A8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E829B0E6-2549-4EA3-B836-C1FA4A08324F}
+	EndGlobalSection
+EndGlobal
